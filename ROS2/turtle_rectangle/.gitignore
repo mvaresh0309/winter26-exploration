@@ -1,0 +1,11 @@
+# VS Code local cache & IntelliSense databases
+.vscode/
+
+# Python cache
+__pycache__/
+*.py[cod]
+
+# ROS 2 build folders (in case they ever appear here)
+build/
+install/
+log/
